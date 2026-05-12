@@ -20,16 +20,19 @@
 
 **English** – Fluent
 
-**Mandarin (Chinese)** – Beginner
+**Mandarin (Chinese)** – Intermediate
 
 **Hindi** – Native
 
-**Spanish** – Intermediate
+**Spanish** – Fluent
 
-**Portuguese** – Intermediate
+**Portuguese** – Upper Intermediate
 
 **Marathi** – Native
 
+**Punjabi** – Upper Intermediate
+
+**Italian** - Beginner
 
 ---
 
