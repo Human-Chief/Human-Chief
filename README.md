@@ -25,7 +25,6 @@ I'm currently refining my skills, expanding my professional portfolio, exploring
 - 📣 Exploring Digital Marketing & Marketing Analytics
 - 🌱 Continuously learning and improving my skill set
 - 🌍 Multilingual — comfortable across 7 languages
-- ✍️ Ambidextrous — I can write with both hands!
 - 💼 Open to job opportunities and collaborations
 
 > "Human by nature. Curious by default. Multidisciplinary by choice."
