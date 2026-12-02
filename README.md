@@ -6,7 +6,7 @@
 # Hey, I'm Manav Patil 👋
 ### `HumanChief` | ManavPatil
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=CS+%26+Statistics+Graduate;Data+Science+%26+Analytics+Enthusiast;Digital+Marketing+%26+Technology;Multilingual+%7C+Ambidextrous;Always+Learning%2C+Always+Exploring" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=CS+%26+Statistics+Graduate;Data+Science+%26+Analytics+Enthusiast;Digital+Marketing+%26+Technology;Multilingual+%7C+Multidisciplinary;Always+Learning%2C+Always+Exploring" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=HumanChief&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 
