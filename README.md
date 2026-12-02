@@ -134,7 +134,7 @@ I'm currently refining my skills, expanding my professional portfolio, exploring
 | 🇬🇧 English | Primary academic language |
 | 🇮🇳 Hindi | Primary everyday language |
 | 🇮🇳 Marathi | Native |
-| 🇵🇰 Punjabi | Reading, writing, listening Fluent & basic speaking |
+| 🇮🇳 Punjabi | Reading, writing, listening Fluent & basic speaking |
 | 🇪🇸 Spanish | Upper Intermediate – Business & Conversational |
 | 🇵🇹 Portuguese | Intermediate - Conversational |
 | 🇨🇳 Mandarin Chinese | Beginner – Good in Pinyin Learning Hanzi |
